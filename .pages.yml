@@ -1,0 +1,28 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: diary_entries
+    label: Capítulos del diario
+    type: file
+    path: data/entries.json
+    list: true
+    fields:
+      - name: title
+        label: Título
+        type: string
+        required: true
+      - name: category
+        label: Tipo de entrada
+        type: string
+      - name: date
+        label: Fecha
+        type: string
+      - name: body
+        label: Texto del capítulo
+        type: text
+        required: true
+      - name: cover
+        label: Fotografía principal
+        type: image
