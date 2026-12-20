@@ -1,6 +1,6 @@
 media:
   input: uploads
-  output: /uploads
+  output: /Sacate.we/uploads
 
 content:
   - name: diary_entries
